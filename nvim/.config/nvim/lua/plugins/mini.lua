@@ -9,6 +9,12 @@ return {
       options = { try_as_border = true },
     })
 
+    -- Highlight hex colors (#rrggbb) in their own color
+    local hipatterns = require("mini.hipatterns")
+    hipatterns.setup({
+      highlighters = { hex_color = hipatterns.gen_highlighter.hex_color() },
+    })
+
     -- Simple start screen when opening nvim without arguments
     vim.api.nvim_create_autocmd("VimEnter", {
       group = vim.api.nvim_create_augroup("custom-dashboard", { clear = true }),

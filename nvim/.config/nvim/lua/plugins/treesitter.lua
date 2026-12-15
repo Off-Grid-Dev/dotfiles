@@ -22,8 +22,6 @@ return {
         "lua",
         "markdown",
         "markdown_inline",
-        "php",
-        "rust",
         "tsx",
         "typescript",
         "vim",

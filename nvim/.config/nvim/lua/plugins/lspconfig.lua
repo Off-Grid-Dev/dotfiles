@@ -7,7 +7,7 @@ return {
     "saghen/blink.cmp",
   },
   opts = {
-    -- Per-language servers live in their own files (cpp.lua, rust.lua, web.lua, …)
+    -- Per-language servers live in their own files (cpp.lua, go.lua, web.lua, …)
     -- and merge into this table through lazy.nvim spec merging.
     -- Set `enabled = false` on a server to keep mason-lspconfig from starting it.
     servers = {
