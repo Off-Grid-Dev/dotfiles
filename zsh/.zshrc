@@ -1,4 +1,15 @@
 # ==========================================
+# Homebrew + completion
+# ==========================================
+# Puts brew on PATH and its completions dir on fpath
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+autoload -Uz compinit
+compinit
+zstyle ':completion:*' menu select
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'   # case-insensitive
+
+# ==========================================
 # My stuff
 # ==========================================
 alias zwish="source ~/.zshrc"
