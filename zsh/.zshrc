@@ -25,3 +25,20 @@ alias grabitall="git fetch --all"
 # Android simulator
 # ==========================================
 export JAVA_HOME=/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home
+
+# Default editor (used by Claude Code ctrl+g and other tools)
+export EDITOR=nvim
+export VISUAL=nvim
+
+# ==========================================
+# Welcome screen (WezTerm only, skipped in small split panes)
+# ==========================================
+source ~/.config/zsh/splash.zsh
+if [[ $TERM_PROGRAM == WezTerm && -z $NO_SPLASH ]] && (( COLUMNS >= 90 && LINES >= 18 )); then
+  splash
+fi
+
+# ==========================================
+# Local LLM (llama.cpp): llm, llm-embed, llm-stop
+# ==========================================
+source ~/.config/zsh/llm.zsh
