@@ -42,3 +42,8 @@ fi
 # Local LLM (llama.cpp): llm, llm-embed, llm-stop
 # ==========================================
 source ~/.config/zsh/llm.zsh
+
+# ==========================================
+# Rust (Homebrew rustup; cargo install puts binaries in ~/.cargo/bin)
+# ==========================================
+export PATH="/opt/homebrew/opt/rustup/bin:$HOME/.cargo/bin:$PATH"
