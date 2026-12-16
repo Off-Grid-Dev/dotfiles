@@ -85,7 +85,7 @@ map("n", "<C-l>", "<C-w>l", { desc = "Move to right window" })
 for _, key in ipairs({ "h", "j", "k", "l" }) do
   local arrow = key == "h" and "left" or key == "j" and "down" or key == "k" and "up" or "right"
   map("n", "<" .. arrow .. ">", function()
-    vim.notify("Use " .. key .. " to move " .. arrow, vim.log.levels.INFO)
+    vim.notify("Use " .. key .. " to move " .. arrow .. " you noob.", vim.log.levels.INFO)
   end, { desc = "Disabled (use " .. key .. ")" })
 end
 

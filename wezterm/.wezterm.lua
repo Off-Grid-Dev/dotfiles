@@ -10,13 +10,13 @@ config.harfbuzz_features = { 'calt=1', 'clig=1', 'liga=1' }
 
 -- ── Appearance ───────────────────────────────────────────────────────────────
 config.color_scheme = 'Catppuccin Mocha'
-config.window_background_opacity = 0.85
+config.window_background_opacity = 0.95
 config.window_decorations = 'TITLE | RESIZE'
 config.use_fancy_tab_bar = true
 config.tab_bar_at_bottom = true
 config.hide_tab_bar_if_only_one_tab = false
 config.tab_and_split_indices_are_zero_based = false
-config.inactive_pane_hsb = { saturation = 0.9, brightness = 0.8 }
+config.inactive_pane_hsb = { saturation = 0.9, brightness = 0.7 }
 
 config.window_padding = {
   left = '1cell',
@@ -27,7 +27,7 @@ config.window_padding = {
 
 -- ── Window ───────────────────────────────────────────────────────────────────
 config.initial_cols = 120
-config.initial_rows = 20
+config.initial_rows = 28
 config.window_close_confirmation = 'NeverPrompt'
 config.enable_scroll_bar = false
 

@@ -11,17 +11,15 @@ return {
 
     markview.setup({
       -- Grunnerleggende konfigurasjon (kan tilpasses etter eget ønske)
-      preview = {
+      preview     = {
         filetypes = { "markdown", "quarto", "rmd" },
         ignore_fp = { "text" },
       },
-      
       -- Eksempel på hvordan du kan endre ikoner for overskrifter (valgfritt)
-      headings = {
+      headings    = {
         enable = true,
         shift_width = 1,
       },
-
       -- Aktiver/deaktiver spesifikke elementer du vil style
       code_blocks = { enable = true },
       tables      = { enable = true },
