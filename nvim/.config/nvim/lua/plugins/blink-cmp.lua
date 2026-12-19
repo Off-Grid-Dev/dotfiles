@@ -61,18 +61,8 @@ return {
       },
     },
     sources = {
-      default = { "lsp", "path", "snippets", "buffer", "codecompanion", "minuet" },
+      default = { "lsp", "path", "snippets", "buffer" },
       providers = {
-        codecompanion = {
-          name = "CodeCompanion",
-          module = "codecompanion.providers.completion.blink",
-          enabled = true,
-        },
-        minuet = {
-          name = "minuet",
-          module = "minuet.blink",
-          score_offset = 100,
-        },
         lsp = {
           name = "LSP",
           module = "blink.cmp.sources.lsp",
